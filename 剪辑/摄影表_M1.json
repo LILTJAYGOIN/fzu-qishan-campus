@@ -1,0 +1,72 @@
+{
+ "fps": 24,
+ "total": 9960,
+ "width": 1920,
+ "height": 1080,
+ "sample": [
+  48,
+  12,
+  6
+ ],
+ "by_chapter": {},
+ "probes": 2,
+ "split": 144,
+ "samples": [
+  {
+   "from": "8a.47",
+   "count": 144,
+   "name": "日晷与同学_M1"
+  },
+  {
+   "from": "2e.56",
+   "count": 156,
+   "name": "化院与杨鸿耀楼_M1"
+  },
+  {
+   "from": "7b.306",
+   "count": 216,
+   "name": "飞越校名石_M1"
+  },
+  {
+   "from": "7c.98",
+   "count": 168,
+   "name": "嘉锡大道_M1"
+  },
+  {
+   "from": "8c.23",
+   "count": 168,
+   "name": "双桥与倒影_M1"
+  },
+  {
+   "from": "1a.17",
+   "count": 120,
+   "name": "文源路过树_M1"
+  },
+  {
+   "from": "5b.5",
+   "count": 133,
+   "name": "紫金楼下_M1"
+  },
+  {
+   "from": "6e.69",
+   "count": 156,
+   "name": "晋江楼与连廊_M1"
+  },
+  {
+   "from": "8f.7",
+   "count": 240,
+   "name": "转向南馆_M1"
+  },
+  {
+   "from": "3a.120",
+   "count": 144,
+   "name": "回看公共教学楼_M1"
+  },
+  {
+   "from": "9d.262",
+   "count": 144,
+   "name": "回望校园_M1"
+  }
+ ],
+ "music": "CF6"
+}

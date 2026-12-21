@@ -1,0 +1,154 @@
+{
+ "title": "雨线 · 连飞变奏",
+ "frames": 9960,
+ "samples": 19920000,
+ "fps": 24,
+ "rate": 48000,
+ "beats": 540,
+ "cues": [
+  {
+   "mark": "1a",
+   "title": "雨留在叶子上",
+   "at": 0.0,
+   "bar": 1,
+   "bars": 5,
+   "chords": "D9 D9 G6 D1 As"
+  },
+  {
+   "mark": "2a",
+   "title": "一排排窗",
+   "at": 14.708333333333334,
+   "bar": 6,
+   "bars": 12,
+   "chords": "Bm G D1 As Em G1 D A1 Bml G Em As"
+  },
+  {
+   "mark": "2f",
+   "title": "午后白墙",
+   "at": 49.75,
+   "bar": 18,
+   "bars": 5,
+   "chords": "G9 A Bml Fm G"
+  },
+  {
+   "mark": "3a",
+   "title": "身后的弧线",
+   "at": 65.91666666666667,
+   "bar": 23,
+   "bars": 9,
+   "chords": "D G D1 G9 Em As Bm G6 A"
+  },
+  {
+   "mark": "4a",
+   "title": "隔岸",
+   "at": 94.91666666666667,
+   "bar": 32,
+   "bars": 11,
+   "chords": "D9 G6 D1 As Bm Fm G D1 Em Gm D2"
+  },
+  {
+   "mark": "5a",
+   "title": "红砖旁",
+   "at": 128.375,
+   "bar": 43,
+   "bars": 15,
+   "chords": "Bm Fm G A Bml G D A1 Em Fm G As Em G A7"
+  },
+  {
+   "mark": "6a",
+   "title": "往东的树隙",
+   "at": 171.16666666666666,
+   "bar": 58,
+   "bars": 11,
+   "chords": "Bm Fm G D1 Em G1 A Bml G6 D2 As"
+  },
+  {
+   "mark": "6d",
+   "title": "留在空中的光",
+   "at": 202.41666666666666,
+   "bar": 69,
+   "bars": 11,
+   "chords": "G A Bm Fm G1 D2 Em E As A As"
+  },
+  {
+   "mark": "7b",
+   "title": "校名石",
+   "at": 236.375,
+   "bar": 80,
+   "bars": 6,
+   "chords": "D A1 Bm G6 Em1 As"
+  },
+  {
+   "mark": "7c",
+   "title": "望向钟楼",
+   "at": 254.04166666666666,
+   "bar": 86,
+   "bars": 6,
+   "chords": "D D1 G9 Em Bm Fm"
+  },
+  {
+   "mark": "7d",
+   "title": "渐近",
+   "at": 272.5416666666667,
+   "bar": 92,
+   "bars": 5,
+   "chords": "G D1 Em G1 As"
+  },
+  {
+   "mark": "8a",
+   "title": "双桥开",
+   "at": 288.4166666666667,
+   "bar": 97,
+   "bars": 4,
+   "chords": "D9 G6 D1 As"
+  },
+  {
+   "mark": "dial",
+   "title": "留白",
+   "at": 301.99362272740007,
+   "bar": 101,
+   "bars": 2,
+   "chords": "G6 D9"
+  },
+  {
+   "mark": "8g",
+   "title": "岛外见桥",
+   "at": 306.5,
+   "bar": 103,
+   "bars": 7,
+   "chords": "D9 Em1 G9 Bml A G6 Gm"
+  },
+  {
+   "mark": "8d",
+   "title": "落日沉入湖边",
+   "at": 329.875,
+   "bar": 110,
+   "bars": 7,
+   "chords": "D2 Bml G9 Em1 Gm D2 As"
+  },
+  {
+   "mark": "9a",
+   "title": "弧廊",
+   "at": 352.0,
+   "bar": 117,
+   "bars": 8,
+   "chords": "G6 D1 Em As Bm G D2 A"
+  },
+  {
+   "mark": "9c",
+   "title": "最后的弯道",
+   "at": 378.0,
+   "bar": 125,
+   "bars": 3,
+   "chords": "Bm Fm G"
+  },
+  {
+   "mark": "9d",
+   "title": "又见来时路",
+   "at": 388.375,
+   "bar": 128,
+   "bars": 8,
+   "chords": "D G Bm Fm G Gm D9 DE"
+  }
+ ]
+}

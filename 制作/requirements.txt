@@ -1,0 +1,14 @@
+# Win x64 • CPython 3.14.6。Blender 使用内嵌 Python，无须装入这些包。
+numpy==2.5.4
+Pillow==13.0.0
+opencv-python==5.0.0.93
+requests==2.34.2
+moderngl==5.13.0
+glcontext==3.2.0
+mapbox-earcut==2.1.0
+scipy==1.18.1
+shapely==2.2.0
+fonttools==4.69.1
+beautifulsoup4==4.15.0
+soupsieve==4.1.5
+typing_extensions==4.16.0

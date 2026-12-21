@@ -1,0 +1,34 @@
+{
+  "qishan.zip": {
+    "members": 2247,
+    "content_sha256": "e5975f567fc8ab69e9369b5b8d1e37480b359ee23b36c34a9590170e74dec7d7"
+  },
+  "qishan_W09R1.zip": {
+    "members": 2247,
+    "content_sha256": "95022dd2c98365185a232a2cba38b2d4904ec403fe58162c7e5283fddcdca042"
+  },
+  "qishan_W09R2.zip": {
+    "members": 2247,
+    "content_sha256": "7367851b7004731aa5780c149f10acb32e9291b179183f0b4206e620a9709d28"
+  },
+  "qishan_R3.zip": {
+    "members": 2247,
+    "content_sha256": "ea30fef4056e37b91237b79444c390e27479f9d5ad868b0d935182e9709acd91"
+  },
+  "qishan_R4.zip": {
+    "members": 2247,
+    "content_sha256": "607def92a8fd2b1e52c7c380b521f7ea40424d2faf37a0cbc42d0fc3143706ce"
+  },
+  "步态.npz": {
+    "members": 95,
+    "content_sha256": "954492bf45e966083030aeeb746b8e4ba09309001a13cb09f6b5d80097f38f87"
+  },
+  "湿度分布.npz": {
+    "members": 1,
+    "content_sha256": "6704601211605f4d613b12aecb11394370d5e377c7c5c9c76f15742b23fbcb19"
+  },
+  "水域.npz": {
+    "members": 1,
+    "content_sha256": "94c2c3d81fc8f4adc993f9e6e390e0274ca3d3b5aea074007dacd17ad126d60e"
+  }
+}

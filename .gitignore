@@ -11,6 +11,7 @@ Thumbs.db
 *.wav
 *.zip
 *.mp4
+!/docs/media/lake-18s.mp4
 *.partial
 *.part
 /工作台/
@@ -28,3 +29,5 @@ Thumbs.db
 /剪辑/声音/单音/
 /剪辑/字稿/
 *.ttf
+/制作/data/qishan.json
+/剪辑/声音/分轨/

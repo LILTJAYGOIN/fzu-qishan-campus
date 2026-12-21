@@ -1,0 +1,17 @@
+{
+ "METADATA.pb": {
+  "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/METADATA.pb",
+  "length": 844,
+  "sha256": "7e21912b6659b58694f0b999e69ad5a95da12fdc453565059727a2467e525f84"
+ },
+ "OFL.txt": {
+  "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/OFL.txt",
+  "length": 4397,
+  "sha256": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08"
+ },
+ "MaShanZheng-Regular.ttf": {
+  "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/MaShanZheng-Regular.ttf",
+  "length": 5857936,
+  "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb"
+ }
+}

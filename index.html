@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>循弧入湖　福州大学旗山校区</title>
+<style>
+:root{background:#111716;color:#f7f4e9;--green:#111716;--gold:#e7c896;--dim:#a6b6ad;--line:#33403a;font:15px/1.6 "Microsoft YaHei UI","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}button{border:0;background:none;font:inherit;cursor:pointer;padding:0;color:inherit}button:disabled{cursor:default}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+body{max-width:1490px;width:min(94vw,max(980px,calc((100vh - 216px) * 1.778)));margin:auto}
+header,nav,.head,.byline,.play,.tools,footer{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:20px}
+header{height:72px}h1,p,h2{margin:0;font-size:inherit;font-weight:400}
+.head{gap:15px}.head svg{height:30px;width:40px;color:var(--gold)}h1,summary{font:600 21px/1.3 'SimSun','Songti SC',serif;letter-spacing:.125em}
+.head span{font-size:13px;color:#b0bfb7;letter-spacing:.16em;border-left:1px solid #54615a;padding-left:17px}
+.tools{gap:28px}a:hover,button:hover,summary:hover{color:var(--gold)}
+.tools a{font-size:14px;letter-spacing:.05em;white-space:nowrap}
+.tools svg,footer svg{width:15px;height:15px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.4}
+.tools .go{color:var(--gold)}
+.screen{position:relative;width:100%;aspect-ratio:16/9;background:#060807;overflow:hidden}
+video,#start{position:absolute;width:100%;height:100%;inset:0;object-fit:contain;display:block}
+#start{cursor:pointer;background:linear-gradient(0deg,#020a0abc,transparent 36%),linear-gradient(45deg,#10191255,transparent 39%)}
+#start[hidden],#note[hidden]{display:none}
+#start:focus-visible{outline-offset:-4px}
+#title{width:38%;position:absolute;left:2.6%;bottom:12%;max-height:31%;object-fit:contain;object-position:left bottom}
+.byline{color:#fff9e8;position:absolute;left:5.9%;bottom:8.6%;font-size:clamp(12px,1.15vw,18px);letter-spacing:.22em;gap:1.3em;text-shadow:0 1px 7px #14201d}
+.byline i{display:block;width:31px;height:1px;background:#e9dcc7}
+.play{justify-content:center;position:absolute;left:50%;top:50%;height:clamp(55px,8vw,86px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#17252280;border:1px solid #fffc;color:#fffef4;transition:background .22s,color .22s,transform .24s}
+.play svg{width:27%;position:relative;left:3%;fill:currentColor}
+#start:hover .play,#start:focus-visible .play{background:#f6f0df;color:#1c2b26;transform:translate(-50%,-50%) scale(1.04)}
+.facts{position:absolute;bottom:8.8%;right:5%;color:#fffdf6;font-size:13px;letter-spacing:.135em;line-height:1.5;font-variant-numeric:tabular-nums}
+#note{color:var(--gold);background:#25312d;padding:9px 13px}
+nav{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:9px;margin:19px 0 23px}
+nav button{display:block;text-align:left;min-width:0;line-height:1.35;position:relative}
+nav button:before{content:"";height:2px;background:transparent;display:block;position:absolute;left:0;right:0;top:-5px}
+nav button[aria-current=true]:before{background:var(--gold)}
+nav img{width:100%;aspect-ratio:2.25;display:block;object-fit:cover;opacity:.69;transition:opacity .2s}
+nav button:hover img,nav button[aria-current=true] img,nav button:focus img{opacity:1}
+nav time{position:absolute;top:4px;left:4px;color:#fff;background:#0e1918b0;padding:1px 4px;border-radius:1px;font:12px/1.36 Consolas,monospace}
+nav button span{display:block;margin-top:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;color:#c4d1c8}
+nav button[aria-current=true] span,nav button:hover span{color:var(--gold)}
+footer{color:var(--dim);padding:18px 0 30px;border-top:1px solid var(--line);flex-wrap:wrap;font-size:13px}
+footer div{display:flex;column-gap:22px;row-gap:9px;flex-wrap:wrap}
+footer a{color:#d5ddd3}footer .log{color:var(--gold)}
+@media(max-width:970px){
+body{width:94%}header{height:66px}h1{font-size:19px}.head{gap:10px}.tools{gap:14px}nav{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:20px}.byline{font-size:12px}footer{gap:12px}}
+@media(max-width:635px){
+body{width:100%}header,footer{margin:0 4%}header{height:58px}header .head span,.tools a:first-child{display:none}
+.head svg{width:31px}h1{font-size:17px;letter-spacing:.05em}.tools a{font-size:12px}.head{gap:8px}
+nav{grid-template-columns:repeat(3,minmax(0,1fr));margin:22px 4%;gap:20px 9px}nav button span{font-size:13px;margin-top:6px}
+#title{width:42%;bottom:13%}.byline{font-size:10px;letter-spacing:.09em;gap:7px;bottom:6.4%}.byline i{width:12px}.facts{font-size:10px;bottom:6.4%;letter-spacing:.08em}.play{height:46px}footer div{column-gap:15px}footer{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.tools button{white-space:nowrap;font-size:14px}
+.intro{display:flex;justify-content:space-between;color:var(--dim);gap:12px;padding-top:14px;font-size:13px}
+.intro a{color:var(--gold)}
+.work{padding:36px 0 44px;border-top:1px solid var(--line)}
+.work-top,.legend,.stepper{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.work-top{margin-bottom:22px}
+.eyebrow{font-size:12px;color:var(--gold);letter-spacing:.17em}
+h2{font:500 27px/1.4 'Songti SC','SimSun',serif;margin-top:8px;letter-spacing:.06em}
+.stepper{font:14px/1.2 Consolas,monospace;color:var(--dim);font-variant-numeric:tabular-nums}
+.stepper button{font:22px/40px sans-serif;width:42px;height:42px;display:block;color:var(--gold);border:1px solid #53615b;border-radius:50%}
+.stepper button:hover{background:var(--gold);color:var(--green)}
+.compare{aspect-ratio:16/9;isolation:isolate;position:relative;background:#0d1412;overflow:hidden;--cut:50%}
+.compare img,.compare input{inset:0;position:absolute;width:100%;height:100%;margin:0;display:block}
+#before{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+.compare input{opacity:0;cursor:ew-resize;touch-action:pan-y}
+.compare:focus-within{outline:2px solid var(--gold);outline-offset:3px}
+.pin{position:absolute;left:var(--cut);top:0;height:100%;width:1px;background:#fff8dc;pointer-events:none}
+.pin:after{content:"↔";position:absolute;top:50%;background:#172522dd;border:1px solid #fffc;border-radius:50%;width:44px;height:44px;text-align:center;font:24px/44px sans-serif;transform:translate(-50%,-50%);color:white}
+.side{position:absolute;top:4%;font-size:13px;letter-spacing:.12em;color:#fff;background:#0f1a16bb;padding:3px 10px}
+.before{left:2%}.after{right:2%}.legend{margin-top:14px}
+.legend p{color:#bdccc4;font-size:14px}#jumpTo{color:var(--gold);white-space:nowrap;font-size:14px}
+@media(max-width:635px){
+.tools button{font-size:12px}.tools a.go{display:inline}
+.intro,.work-top,.legend{margin:0 4%}.intro{flex-wrap:wrap;padding-top:12px;gap:4px}
+.intro,.legend p,#jumpTo{font-size:12px}.work-top{margin-bottom:16px}.work{padding:24px 0}
+.stepper{font-size:12px;gap:8px}.stepper button{width:34px;height:34px;line-height:32px}h2{font-size:22px}
+.eyebrow{font-size:10px;letter-spacing:.03em}.side{font-size:10px}
+.legend{flex-wrap:wrap;gap:8px;margin-top:13px}
+.pin:after{width:34px;height:34px;line-height:34px;font-size:20px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="head"><svg viewBox="0 0 51 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 22C9 4 37-1 48 21M8 22q17-15 34 0M16 18v-6l8 2v4m6 0v-5l5-1v7M1 24h43m-35 4h37m-31 4h18"/></svg><h1>福州大学</h1><span>旗山校区</span></div>
+  <div class="tools"><input id="pick" hidden type="file" accept="video/mp4,.mp4"><button id="open" type="button">载入正片</button><a class="go" href="https://github.com/LILTJAYGOIN/fzu-qishan-campus/releases/download/v1.0.0/FZU-Qishan-1080p.mp4">下载正片 <svg viewBox="0 0 18 18"><path d="M4 14 14 4 M5 4h9v9"/></svg></a></div>
+</header>
+<main>
+<div class="screen">
+<video id="film" playsinline preload="metadata" poster="docs/media/lake.jpg" src="docs/media/lake-18s.mp4" aria-label="循弧入湖，福州大学旗山校区，选段或载入的正片"></video>
+<button id="start" type="button" aria-label="播放《循弧入湖》18 秒选段">
+<img id="title" alt="循弧入湖" src="docs/media/title.png">
+<span class="byline">旗山校区<i></i>雨后漫游</span>
+<span class="play"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M2 1Q1 0 1 2V26Q1 28 3 27L23 15Q25 14 22 12Z"/></svg></span>
+<span class="facts">预览　/　00:18</span>
+</button>
+</div>
+<p id="note" role="status" hidden></p>
+<div class="intro"><span>正片 06:55　·　载入本地 MP4，可按地点跳转。</span><a href="#changes">看七处修订 ↓</a></div>
+<nav aria-label="按游览地点播放"><button type="button" aria-label="从 00:00 播放文源路" data-at="0.0000000"><img alt="" src="docs/media/stop-1.jpg"><time>00:00</time><span>文源路</span></button>
+<button type="button" aria-label="从 00:14 播放西侧学院" data-at="14.7083333"><img alt="" src="docs/media/stop-2.jpg"><time>00:14</time><span>西侧学院</span></button>
+<button type="button" aria-label="从 01:05 播放公共教学楼" data-at="65.9166667"><img alt="" src="docs/media/stop-3.jpg"><time>01:05</time><span>公共教学楼</span></button>
+<button type="button" aria-label="从 01:34 播放益清湖" data-at="94.9166667"><img alt="" src="docs/media/stop-4.jpg"><time>01:34</time><span>益清湖</span></button>
+<button type="button" aria-label="从 02:08 播放北侧院楼" data-at="128.3750000"><img alt="" src="docs/media/stop-5.jpg"><time>02:08</time><span>北侧院楼</span></button>
+<button type="button" aria-label="从 02:51 播放晋江楼" data-at="171.1666667"><img alt="" src="docs/media/stop-6.jpg"><time>02:51</time><span>晋江楼</span></button>
+<button type="button" aria-label="从 03:44 播放东门回望" data-at="224.7083333"><img alt="" src="docs/media/stop-7.jpg"><time>03:44</time><span>东门回望</span></button>
+<button type="button" aria-label="从 04:48 播放思勤湖" data-at="288.4166667"><img alt="" src="docs/media/stop-8.jpg"><time>04:48</time><span>思勤湖</span></button>
+<button type="button" aria-label="从 05:52 播放归途" data-at="352.0000000"><img alt="" src="docs/media/stop-9.jpg"><time>05:52</time><span>归途</span></button></nav>
+<section class="work" id="changes">
+  <div class="work-top">
+    <div><p class="eyebrow">幕后手记　/　同一帧的两次拍摄</p>
+      <h2 id="caption">嘉锡楼后翼</h2></div>
+    <div class="stepper">
+      <button aria-label="上一组对照" id="prev">←</button>
+      <span id="number" aria-live="polite"></span>
+      <button aria-label="下一组对照" id="next">→</button>
+    </div>
+  </div>
+  <div class="compare">
+    <img id="after" alt="交付画面" loading="lazy" width="1920" height="1080">
+    <img id="before" alt="最初摄影" loading="lazy" width="1920" height="1080">
+    <div class="pin" aria-hidden="true"></div>
+    <span class="side before">初拍</span><span class="side after">交付</span>
+    <input id="split" type="range" min="0" max="100" value="50" aria-label="拖动对照，向左看交付画面，向右看初拍">
+  </div>
+  <div class="legend">
+    <p id="hint"></p>
+    <button type="button" id="jumpTo"></button>
+  </div>
+</section>
+</main>
+<footer>
+  <p>独立三维复原　·　AI 参与制作　·　原创配乐《雨线》</p>
+  <div><a class="log" href="https://github.com/LILTJAYGOIN/fzu-qishan-campus">项目与署名 ↗</a><a href="https://github.com/LILTJAYGOIN/fzu-qishan-campus/releases/download/v1.0.0/Siqin-Lake-90s.mp4">《思勤湖》90 秒 ↗</a><a href="https://github.com/LILTJAYGOIN/fzu-qishan-campus/releases/tag/v1.0.0">工程下载 ↗</a></div>
+</footer>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const film=el('film'), cover=el('start'), note=el('note'), pick=el('pick');
+const stops=Array.from(document.querySelectorAll('nav button'));
+const show=(message="")=>{note.textContent=message;note.hidden=!message};
+let full=false, wanted={time:0,play:true}, objectURL;
+const sample='docs/media/lake-18s.mp4';
+function update(){
+  let where=-1;
+  if(full)stops.forEach((b,i)=>{if(film.currentTime+.001>=Number(b.dataset.at))where=i});
+  stops.forEach((b,i)=>b.setAttribute('aria-current', String(where===i)));
+}
+function go(t,play=true) {
+  show(); cover.hidden=true; film.controls=true;
+  film.currentTime=t;
+  if(play)film.play().catch(err=>{
+    if(err.name!=='AbortError')show('请用播放控件继续，或用支持 H.264 的本机播放器观看。')
+  });
+  else film.pause();
+  film.scrollIntoView({block:'nearest'});
+}
+function choose(time=0,play=true) {
+  wanted={time,play};
+  pick.value="";
+  pick.click();
+}
+function locate(time,play=true) {
+  if(full)go(time,play);
+  else choose(time,play);
+}
+function restore(){
+  full=false; film.pause(); film.src=sample; film.controls=false; cover.hidden=false;
+  if(objectURL)URL.revokeObjectURL(objectURL);
+  objectURL=null;
+  el('open').textContent='载入正片';update();
+}
+el('open').onclick=()=>choose();
+cover.onclick=()=>go(0);
+pick.onchange=()=>{
+  const file=pick.files[0];
+  if(!file)return;
+  film.pause(); full=false;
+  if(objectURL)URL.revokeObjectURL(objectURL);
+  objectURL=URL.createObjectURL(file);
+  film.src=objectURL;
+};
+film.onloadedmetadata=()=>{
+  if(!objectURL || film.currentSrc!==objectURL)return;
+  if(Math.abs(film.duration-415)>.2 || film.videoWidth!==1920 || film.videoHeight!==1080){
+    restore();show('请载入 6 分 55 秒的 FZU-Qishan-1080p.mp4，短片可单独播放。');return;
+  }
+  full=true;el('open').textContent='更换正片';go(wanted.time,wanted.play);update()
+};
+film.onerror=()=>{
+  if(objectURL)restore();
+  show('未能播放。请检查本地 MP4 和浏览器对 H.264 的支持。')
+};
+film.onended=()=>{if(!full)restore()};
+film.ontimeupdate=update;film.onseeking=update;
+for(const button of stops)button.onclick=()=>locate(Number(button.dataset.at));
+const pairs=[
+  {
+    "f": 914,
+    "name": "嘉锡楼后翼",
+    "time": "00:38.083",
+    "note": "看中间无窗墙的外机、向外斜出的窗扇、横向短线，再看墙脚的小院。",
+    "revision": "W09R2"
+  },
+  {
+    "f": 2800,
+    "name": "63 号楼",
+    "time": "01:56.667",
+    "note": "看水湾后面方形高楼。低跨屋面接到左侧实墙，东窗不再有一段被堵住。",
+    "revision": "R4"
+  },
+  {
+    "f": 2804,
+    "name": "黄廷方楼北侧",
+    "time": "01:56.833",
+    "note": "留意蓝色车棚和停车排。沿车位前方新接出的灰色车道能回到右侧支路。",
+    "revision": "R4"
+  },
+  {
+    "f": 2874,
+    "name": "水亭与弧堤",
+    "time": "01:59.750",
+    "note": "水亭后面的新步道绕过林木。右下圆厅前的浅色弧堤已接到建筑铺地。",
+    "revision": "R4"
+  },
+  {
+    "f": 3184,
+    "name": "紫金楼南翼",
+    "time": "02:12.667",
+    "note": "向阳的侧墙保留连续腰线，二、三层墙上的短窗台和多余机组已经取消。",
+    "revision": "R3S"
+  },
+  {
+    "f": 3581,
+    "name": "紫金楼东翼",
+    "time": "02:29.208",
+    "note": "三片外开窗装在窗洞内，保留窗扇和框内倒影。近景只收弱三片玻璃的蓝白反光。",
+    "revision": "MXA"
+  },
+  {
+    "f": 3734,
+    "name": "机械学院门厅",
+    "time": "02:35.583",
+    "note": "看竖牌右侧的蓝玻璃。上悬窗的反光、树影和对面楼的窗排会随视角移动。",
+    "revision": "MXA"
+  }
+];
+let current=0;
+const split=el('split');
+function wipe(){
+  split.parentElement.style.setProperty('--cut',split.value+'%');
+  split.setAttribute('aria-valuetext','初拍占 '+split.value+'%');
+}
+split.oninput=wipe;
+function setPair(i) {
+  current=(i+pairs.length)%pairs.length;
+  const item=pairs[current];
+  el('number').textContent=String(current+1).padStart(2,'0')+' / 07';
+  el('caption').textContent=item.name;
+  el('before').src='docs/media/before-'+item.f+'.jpg';
+  el('after').src='docs/media/after-'+item.f+'.jpg';
+  el('hint').textContent=item.note;
+  el('jumpTo').textContent='在正片中定位　'+item.time+' ↗';
+  el('jumpTo').onclick=()=>locate((item.f+.35)/24,false);
+  split.value=item.f===914?66:50;wipe();
+}
+el('prev').onclick=()=>setPair(current-1);
+el('next').onclick=()=>setPair(current+1);
+setPair(0);update();
+</script>
+</body>
+</html>

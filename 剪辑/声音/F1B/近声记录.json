@@ -1,0 +1,141 @@
+{
+ "source": "AV11",
+ "frames": 9960,
+ "events": [
+  {
+   "kind": "石面车轮",
+   "actor": "Ride5",
+   "slot": 7,
+   "path": "文源路骑行-1",
+   "start": 3.61,
+   "end": 8.83,
+   "nearest": 6.23,
+   "metres": 18.6715,
+   "pan": -0.5477
+  },
+  {
+   "kind": "石面车轮",
+   "actor": "Ride5",
+   "slot": 6,
+   "path": "弧道骑行1",
+   "start": 259.41,
+   "end": 266.62,
+   "nearest": 263.23,
+   "metres": 11.4465,
+   "pan": 0.8582
+  },
+  {
+   "kind": "湿石脚步",
+   "actor": "Walk6",
+   "slot": 0,
+   "side": "左",
+   "frame": 7025,
+   "second": 292.7292,
+   "metres": 14.186,
+   "pan": -0.159,
+   "speed": 1.252
+  },
+  {
+   "kind": "湿石脚步",
+   "actor": "Walk6",
+   "slot": 0,
+   "side": "右",
+   "frame": 7037,
+   "second": 293.2292,
+   "metres": 12.374,
+   "pan": -0.134,
+   "speed": 1.137
+  },
+  {
+   "kind": "湿石脚步",
+   "actor": "Walk6",
+   "slot": 0,
+   "side": "左",
+   "frame": 7050,
+   "second": 293.7708,
+   "metres": 10.532,
+   "pan": -0.102,
+   "speed": 1.119
+  },
+  {
+   "kind": "湿石脚步",
+   "actor": "Walk6",
+   "slot": 0,
+   "side": "右",
+   "frame": 7063,
+   "second": 294.3125,
+   "metres": 8.846,
+   "pan": -0.05,
+   "speed": 1.318
+  },
+  {
+   "kind": "湿石脚步",
+   "actor": "Walk6",
+   "slot": 0,
+   "side": "左",
+   "frame": 7073,
+   "second": 294.7292,
+   "metres": 7.723,
+   "pan": 0.014,
+   "speed": 1.423
+  },
+  {
+   "kind": "湿石脚步",
+   "actor": "Walk6",
+   "slot": 0,
+   "side": "右",
+   "frame": 7084,
+   "second": 295.1875,
+   "metres": 6.771,
+   "pan": 0.108,
+   "speed": 1.374
+  },
+  {
+   "kind": "湿石脚步",
+   "actor": "Walk6",
+   "slot": 0,
+   "side": "左",
+   "frame": 7095,
+   "second": 295.6458,
+   "metres": 6.221,
+   "pan": 0.212,
+   "speed": 1.275
+  },
+  {
+   "kind": "湿石脚步",
+   "actor": "Walk6",
+   "slot": 0,
+   "side": "右",
+   "frame": 7107,
+   "second": 296.1458,
+   "metres": 6.143,
+   "pan": 0.314,
+   "speed": 1.246
+  },
+  {
+   "kind": "湿石脚步",
+   "actor": "Walk6",
+   "slot": 0,
+   "side": "左",
+   "frame": 7119,
+   "second": 296.6458,
+   "metres": 6.583,
+   "pan": 0.386,
+   "speed": 1.259
+  },
+  {
+   "kind": "湿石脚步",
+   "actor": "Walk6",
+   "slot": 0,
+   "side": "右",
+   "frame": 7131,
+   "second": 297.1458,
+   "metres": 7.418,
+   "pan": 0.427,
+   "speed": 1.27
+  }
+ ],
+ "sole": "ef23fa44eecaef086d0019030ebde3d1b20ef382eb4e525ba2ef71928805b5d1",
+ "camera": "12e734afb34758f20c220c53c01b653a82fa23b779fa63e99485721ed8ba9816",
+ "scene": "9e5da64bf1e23e23d6685dee00d080d2aee14298a1405b90d94e01806bf0245a"
+}
