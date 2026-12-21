@@ -1,0 +1,17 @@
+# Geometry cache keys include Python source bytes. Keep the original line endings.
+*.py -text diff=python
+*.glsl -text
+*.frag -text
+*.vert -text
+*.geom -text
+*.npz binary
+*.jpg binary
+*.png binary
+*.woff2 binary
+*.mp4 binary
+*.csv -text
+*.md text eol=lf
+*.json -text
+*.cube -text
+*.html text eol=lf
+LICENSE text eol=lf
